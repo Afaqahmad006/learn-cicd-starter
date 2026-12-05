@@ -15,7 +15,7 @@ func TestGetAPIKey(t *testing.T) {
 		{
 			name:       "valid API key",
 			authHeader: "ApiKey abc123",
-			want:       "wrong123",
+			want:       "abc123",
 			wantErr:    false,
 		},
 		{
